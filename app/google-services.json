@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "595374728243",
+    "project_id": "jomsharemakan",
+    "storage_bucket": "jomsharemakan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:595374728243:android:642f6d6438295545022f46",
+        "android_client_info": {
+          "package_name": "com.example.jomsharemakan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCciI0n1lq0j6VLvV6KaHV2dGoznhpBwHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
